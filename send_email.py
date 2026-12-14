@@ -2,7 +2,7 @@ import smtplib
 from email.message import EmailMessage
 
 
-from_email_addr ="1169806185@qq.com"
+from_email_addr ="3286447908@qq.com"
 from_email_pass ="scrmwkpywgleiigf"
 to_email_addr ="3851752811@qq.com"
 
